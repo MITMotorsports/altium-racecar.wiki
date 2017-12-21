@@ -1,0 +1,5 @@
+- FSAE Int
+- Switchcraft Conn libraries (2 libraries iirc)
+- Molex library
+- How the fuck is EE Parts/Libraries in PDM organized
+- Using SnapEDA
