@@ -7,3 +7,6 @@
 - space for rotate
 - l to flip to other layer
 - sn for selecting net
+
+During EPDM check-in dialog:
+- cntrl-a, cntrl-k to check-in all, and keep all checked out
