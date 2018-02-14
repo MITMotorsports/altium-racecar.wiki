@@ -1,6 +1,8 @@
 Things that are critical to check during PCB DR (and have been fucked up in the past)!
 
 Before shipping:
+* Are you using our team ruleset in your project?
+* Does your board pass a full DRC including things like short circuit checks, unrouted nets, hole to hole clearances, annular ring, min spacing/width?
 * Are your ICs are powered by and connected to the right rail?
 * If you interfacing CMOS logic components with TTL logic components, are you doing so with the [requisite special intermediate pull-ups?](http://www.rfwireless-world.com/Terminology/TTL-and-CMOS-IC-interfacing.html)?
 * Are you bypassing the input supply to your major ICs? Are these caps neighboring the input supply pin?
