@@ -1,4 +1,4 @@
-Things that are critical to check during DR (and have been fucked up in the past)!
+Things that are critical to check during PCB DR (and have been fucked up in the past)!
 
 Before shipping:
 * Are your ICs are powered by and connected to the right rail?
