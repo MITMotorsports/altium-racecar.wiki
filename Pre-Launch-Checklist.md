@@ -6,6 +6,8 @@ Before shipping:
 * Are you bypassing the input supply to your major ICs? Are these caps neighboring the input supply pin?
 * Are your ICs pins and/or connectors pins actually connected to microcontroller I/O or are they incomplete traces?
 * Did you talk to your favorite MechE/enclosures lead to discuss (1) stable mounting and connector placement? (2) whether your board will fit in the desired spot and whether you got your board dimensions correct? Will your board interfere with fasteners or inserts that your favorite MechE didn't put into CAD?
+    * Do you need mounting holes? Usually 4 bolts in the corners are good enough. Nothing smaller than 6-32 bolt. Leave generous clearance between the mounting hole and traces (>0.60"). ALWAYS USE A LOOSE FIT.
+* Did you look at your board in Altium's 3D view? Are the connectors in the right orientation? Is there enough clearance between the connectors and components and enclosure to fit stubby human fingers around the connectors?
 * Did you size your trace widths correctly? You should know the high current paths on your board (e.g. contactor lines).
 * Did you think about thermals for switching elements or passives on high current paths on your board?
 * Have you thought about expected current consumption from GPIO to off-board components (will voltage sag because of increased draw?) Is it worth it to put in a line-driver?
@@ -22,3 +24,6 @@ Optional but quite helpful
 * Add testpoints for power and programming -- useful in debugging.
 * For LPC11C14 programming, add a 6-pin header -- useful to double check FTDI faults, and very useful as a back-up programming interface.
 * Have you reached out to Linear Tech/Analog/etc. to sponsor your expensive ICs or connectors (>$50)?
+
+Elliot's Very Helpful Hints:
+* 
