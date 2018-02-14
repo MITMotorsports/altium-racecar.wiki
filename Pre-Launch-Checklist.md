@@ -15,6 +15,7 @@ Before shipping:
 * Are you ordering time-critical boards from Chinese boardhouses during Chinese New Year?
 * Are your transformers polluting your ground plane with noise?
 * Have you looked up layout guidelines on the datasheets of your ICs? Have you followed them?
+* If you have an LCD, is it oriented in the correct fashion?
 
 Optional but quite helpful
 * Add testpoints for power and programming -- useful in debugging.
