@@ -21,3 +21,4 @@ Before shipping:
 Optional but quite helpful
 * Add testpoints for power and programming -- useful in debugging.
 * For LPC11C14 programming, add a 6-pin header -- useful to double check FTDI faults, and very useful as a back-up programming interface.
+* Have you reached out to Linear Tech/Analog/etc. to sponsor your expensive ICs or connectors (>$50)?
