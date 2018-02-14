@@ -29,6 +29,7 @@ Before shipping:
 * Do you have reverse polarity and over-voltage protection on your board? Consider using a combination of Zener's and NFET's and protection ICs like this [the LT4356](http://www.linear.com/product/LT4356-1).
 * Do you have HV on your board? Please read the following rules: EV 4.1.7 and EV 4.1.8. If you have HV and LV on the same board they need to be isolated by a certain creepage (distance long surface) and clearance (distance through air) distance. We need to show the judges a physical copy or a picture of every board that has HV and LV on it. To make this process as easy as possible, please place silkscreen and labels that show the HV and LV sides of the board as well as a distance measurement.
 * Have you followed Elliot's guidelines for spec'ing electrical components?
+* Have you "reannotated" your pcb and done the requisite "board level annotation -> back annotate" in your schematics? This way R91 isn't next to R2.
 * Does your silkscreen look like shit? Designators should be close to the parts they represent or it should be clear somehow which parts designators point to, silk should not go on top of exposed copper or holes, silk should be consistently oriented (all silk up or rotated right for example).
 * Check plating of holes. If you don't expect any unplated holes and your drill file has a list of unplated holes you messed up.
 
