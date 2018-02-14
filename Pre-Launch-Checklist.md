@@ -1,6 +1,7 @@
 Things that are critical to check during PCB DR (and have been fucked up in the past)!
 
 Before shipping:
+* Does your schematic compile without errors?
 * Are you using our team ruleset in your project?
 * Does your board pass a full DRC including things like short circuit checks, unrouted nets, hole to hole clearances, annular ring, min spacing/width?
 * Are your ICs are powered by and connected to the right rail?
