@@ -6,7 +6,7 @@ Before shipping:
 * Are you bypassing the input supply to your major ICs? Are these caps neighboring the input supply pin?
 * Are your ICs pins and/or connectors pins actually connected to microcontroller I/O or are they incomplete traces?
 * Did you talk to your favorite MechE/enclosures lead to discuss (1) stable mounting and connector placement? (2) whether your board will fit in the desired spot and whether you got your board dimensions correct? Will your board interfere with fasteners or inserts that your favorite MechE didn't put into CAD?
-    * Do you need mounting holes? Usually 4 bolts in the corners are good enough. Nothing smaller than 6-32 bolt. Leave generous clearance between the mounting hole and traces (>0.60"). ALWAYS USE A LOOSE FIT.
+    * Do you need mounting holes? Usually 4 bolts in the corners are good enough. Nothing smaller than 6-32 bolt. Leave generous clearance between the mounting hole and traces (>0.60"). Always use a loose fit for the mounting holes.
     * Is your board grounded to the enclosure or isolated? Are you mounting holes correspondingly grounded?
 * Did you look at your board in Altium's 3D view? Are the connectors in the right orientation!? Is there enough clearance between the connectors and components and enclosure to fit stubby human fingers around the connectors?
 * Did you size your trace widths correctly? You should know the high current paths on your board (e.g. contactor lines).
