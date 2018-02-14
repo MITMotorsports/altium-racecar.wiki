@@ -16,7 +16,7 @@ Before shipping:
 * Are your transformers polluting your ground plane with noise?
 * Have you looked up layout guidelines on the datasheets of your ICs? Have you followed them?
 * If you have an LCD, is it oriented in the correct fashion?
-* Are you using Molex Micro-fits? (as of writing, the team tries to use micro-fits as opposed to ultra/mini-fits for standardization)
+* If using Molex connectors, are you using micro-fits? (as of writing, the team uses micro-fits as opposed to ultra/mini-fits for standardization)
 
 Optional but quite helpful
 * Add testpoints for power and programming -- useful in debugging.
