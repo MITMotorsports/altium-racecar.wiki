@@ -2,8 +2,9 @@ Things that are critical to check during PCB DR (and have been fucked up in the 
 
 Before shipping:
 * Does your schematic compile without errors?
+    * Keyboard shortcut "c c" on the schematic page to compile. Check "Messages" for report. Last message should say successful copmile.
 * Are you using our team ruleset in your project?
-* Does your board pass a full DRC including things like short circuit checks, unrouted nets, hole to hole clearances, annular ring, min spacing/width?
+* Does your board pass a full DRC including things like short circuit checks, unrouted nets, hole to hole clearances, annular ring, min spacing/width? Ignore silk to silk, silk to mask, mask to mask clearance and minimum sliver rules. Are you sure the DRC didn't catch so many errors (>500) that it gave up checking for the important things? Altium warns you about this.
 * Are your ICs are powered by and connected to the right rail?
 * If you interfacing CMOS logic components with TTL logic components, are you doing so with the [requisite special intermediate pull-ups?](http://www.rfwireless-world.com/Terminology/TTL-and-CMOS-IC-interfacing.html)?
 * Are you bypassing the input supply to your major ICs? Are these caps neighboring the input supply pin?
@@ -11,6 +12,7 @@ Before shipping:
 * Did you talk to your favorite MechE/enclosures lead to discuss (1) stable mounting and connector placement? (2) whether your board will fit in the desired spot and whether you got your board dimensions correct? Will your board interfere with fasteners or inserts that your favorite MechE didn't put into CAD?
     * Do you need mounting holes? Usually 4 bolts in the corners are good enough. Nothing smaller than 6-32 bolt. Leave generous clearance between the mounting hole and traces (>0.60"). Always use a loose fit for the mounting holes.
     * Is your board grounded to the enclosure or isolated? Are you mounting holes correspondingly grounded?
+* Are you going to lose your MechE friend because your connectors are not spaced with normal increments (multiples of .1" or .05")? Nothing worse than two connectors that are 1.002" apart.
 * Did you look at your board in Altium's 3D view? Are the connectors in the right orientation!? Is there enough clearance between the connectors and components and enclosure to fit stubby human fingers around the connectors?
 * Did you size your trace widths correctly? You should know the high current paths on your board (e.g. contactor lines).
 * Did you think about thermals for switching elements or passives on high current paths on your board? You should be calculating the expected dissipation of any power converters, power FETs, or down-regulators to determine if you need a heatsink.
@@ -27,6 +29,8 @@ Before shipping:
 * Do you have reverse polarity and over-voltage protection on your board? Consider using a combination of Zener's and NFET's and protection ICs like this [the LT4356](http://www.linear.com/product/LT4356-1).
 * Do you have HV on your board? Please read the following rules: EV 4.1.7 and EV 4.1.8. If you have HV and LV on the same board they need to be isolated by a certain creepage (distance long surface) and clearance (distance through air) distance. We need to show the judges a physical copy or a picture of every board that has HV and LV on it. To make this process as easy as possible, please place silkscreen and labels that show the HV and LV sides of the board as well as a distance measurement.
 * Have you followed Elliot's guidelines for spec'ing electrical components?
+* Does your silkscreen look like shit? Designators should be close to the parts they represent or it should be clear somehow which parts designators point to, silk should not go on top of exposed copper or holes, silk should be consistently oriented (all silk up or rotated right for example).
+* Check plating of holes. If you don't expect any unplated holes and your drill file has a list of unplated holes you messed up.
 
 Optional but quite helpful
 * Add testpoints for power and programming -- useful in debugging.
