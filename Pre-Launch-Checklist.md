@@ -9,6 +9,9 @@ Before shipping:
 * Did you size your trace widths correctly? What are the high current paths on your board (e.g. contactor lines)?
 * Did you think about thermals for switching elements or passives on high current paths on your board?
 * Have you thought about expected current consumption from GPIO to off-board components (will voltage sag because of increased draw?) Is it worth it to put in a line-driver?
+* Are all your components 0603 (imperial) or larger in size? If not, is there a very good reason why not?
+* Did you create a BoM that has Digikey/Mouser #'s for each component? Are all your target parts in stock?
+* Did you order the panel mount *and* corresponding cable connectors? Did you order the crimps that need to go into each of these connectors? 
 
 Optional but quite helpful
 * Add testpoints for power and programming -- useful in debugging.
