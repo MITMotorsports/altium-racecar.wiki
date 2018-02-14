@@ -21,6 +21,7 @@ Before shipping:
 * If you have an LCD, is it oriented in the correct fashion?
 * If using Molex connectors, are you using micro-fits? (as of writing, the team uses micro-fits as opposed to ultra/mini-fits for standardization)
 * Do you have high frequency signals? Keep trace lengths short for HF, because line inductance matters a lot for HF. Keep caps as close to their target nodes as possible, and clump caps on the top and bottom of the board to keep trace lengths small.
+* Do you have reverse polarity and over-voltage protection on your board? Consider using a combination of Zener's and NFET's and protection ICs like this [the LT4356](http://www.linear.com/product/LT4356-1).
 
 Optional but quite helpful
 * Add testpoints for power and programming -- useful in debugging.
