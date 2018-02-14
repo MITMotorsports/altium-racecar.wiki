@@ -6,7 +6,7 @@ Before shipping:
 * Are you bypassing the input supply to your major ICs? Are these caps neighboring the input supply pin?
 * Are your ICs pins and/or connectors pins actually connected to microcontroller I/O or are they incomplete traces?
 * Did you talk to your favorite MechE/enclosures lead to discuss (1) stable mounting and connector placement? (2) whether your board will fit in the desired spot and whether you got your board dimensions correct? Will your board interfere with fasteners or inserts that your favorite MechE didn't put into CAD?
-* Did you size your trace widths correctly? What are the high current paths on your board (e.g. contactor lines)?
+* Did you size your trace widths correctly? You should know the high current paths on your board (e.g. contactor lines).
 * Did you think about thermals for switching elements or passives on high current paths on your board?
 * Have you thought about expected current consumption from GPIO to off-board components (will voltage sag because of increased draw?) Is it worth it to put in a line-driver?
 * Are all your components 0603 (imperial) or larger in size? If not, is there a very good reason why not?
