@@ -15,4 +15,4 @@ Before shipping:
 
 Optional but quite helpful
 * Add testpoints for power and programming -- useful in debugging.
-* For LPC11C14 programming, a 6-pin header -- useful to double check FTDI faults.
+* For LPC11C14 programming, add a 6-pin header -- useful to double check FTDI faults.
