@@ -13,6 +13,8 @@ Before shipping:
 * Did you create a bill of materials that has Digikey/Mouser #'s for each component? Are all your target parts in stock? Did you submit order requests [here](https://docs.google.com/forms/d/e/1FAIpQLScvQwd5rPFFwmdeZNxjpPJPVgQcO7kjXc-5nZvS5xHbqbcpkQ/viewform)?
 * Did you order the panel mount *and* corresponding cable connectors? Did you order the crimps that need to go into each of these connectors?
 * Are you ordering time-critical boards from Chinese boardhouses during Chinese New Year?
+* Are your transformers polluting your ground plane with noise?
+* Have you looked up layout guidelines on the datasheets of your ICs? Have you followed them?
 
 Optional but quite helpful
 * Add testpoints for power and programming -- useful in debugging.
