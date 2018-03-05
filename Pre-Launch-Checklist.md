@@ -1,12 +1,12 @@
 Things that are critical to check during PCB DR (and have been fucked up in the past)!
 
 Before shipping:
-*** Does your schematic compile without errors?**
-    *** Keyboard shortcut "c c" on the schematic page to compile. Check "Messages" for report. Last message should say successful copmile.**
-    *** Read warnings too! No warnings about off-grid pins (if you get this, make sure pins are actually connected), input to input or output to output connections?**
-*** Are you using our team ruleset in your project?**
-*** Does your board pass a full DRC including things like short circuit checks, unrouted nets, hole to hole clearances, annular ring, min spacing/width? Ignore silk to silk, silk to mask, mask to mask clearance and minimum sliver rules. Are you sure the DRC didn't catch so many errors (>500) that it gave up checking for the important things? Altium warns you about this.**
-*** Did you check your Gerber outputs in CAMTastic and make sure mounting holes and other critical features look right?**
+* **Does your schematic compile without errors?**
+    * Keyboard shortcut "c c" on the schematic page to compile. Check "Messages" for report. Last message should say successful copmile.
+    * Read warnings too! No warnings about off-grid pins (if you get this, make sure pins are actually connected), input to input or output to output connections?
+* **Are you using our team ruleset in your project?**
+* **Does your board pass a full DRC including things like short circuit checks, unrouted nets, hole to hole clearances, annular ring, min spacing/width? Ignore silk to silk, silk to mask, mask to mask clearance and minimum sliver rules. Are you sure the DRC didn't catch so many errors (>500) that it gave up checking for the important things? Altium warns you about this.**
+* **Did you check your Gerber outputs in CAMTastic and make sure mounting holes and other critical features look right?**
 * Are your ICs are powered by and connected to the right rail?
 * If you interfacing CMOS logic components with TTL logic components, are you doing so with the [requisite special intermediate pull-ups?](http://www.rfwireless-world.com/Terminology/TTL-and-CMOS-IC-interfacing.html)?
 * Are you bypassing the input supply to your major ICs? Are these caps neighboring the input supply pin?
